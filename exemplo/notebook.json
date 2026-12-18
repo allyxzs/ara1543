@@ -1,0 +1,60 @@
+{
+  "age": 0,
+  "flag": false,
+  "items": [
+    {
+      "title": "Enrollment place confirmed",
+      "category": "enrollment",
+      "status": "done",
+      "weight": 3,
+      "days": 0,
+      "evidence": true,
+      "severity": 2
+    },
+    {
+      "title": "School meals access",
+      "category": "meals",
+      "status": "done",
+      "weight": 2,
+      "days": 0,
+      "evidence": true,
+      "severity": 2
+    },
+    {
+      "title": "Transport route request",
+      "category": "transport",
+      "status": "pending",
+      "weight": 2,
+      "days": 18,
+      "evidence": false,
+      "severity": 3
+    },
+    {
+      "title": "Inclusion support plan",
+      "category": "inclusion",
+      "status": "progress",
+      "weight": 4,
+      "days": 11,
+      "evidence": true,
+      "severity": 4
+    },
+    {
+      "title": "Report card and records copy",
+      "category": "records",
+      "status": "pending",
+      "weight": 1,
+      "days": 6,
+      "evidence": false,
+      "severity": 1
+    },
+    {
+      "title": "Anti-bullying protocol known",
+      "category": "safety",
+      "status": "urgent",
+      "weight": 3,
+      "days": 3,
+      "evidence": false,
+      "severity": 4
+    }
+  ]
+}
