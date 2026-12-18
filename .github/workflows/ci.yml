@@ -1,0 +1,13 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Tests, demo and chart
+        run: |
+          chmod +x bin/ara1543
+          make check
+          ./bin/ara1543 demo
+          ./bin/ara1543 plan exemplo/notebook.json
